@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-brand-900 font-sans text-white antialiased;
+  }
+  ::selection {
+    @apply bg-brand-400/40;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply rounded-3xl border border-white/10 bg-gradient-to-b from-white/[0.08] to-white/[0.02] shadow-glow backdrop-blur-md;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.25em] text-brand-300;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-6 bg-brand-300;
+  }
+  .h-display {
+    @apply text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-brand-900;
+  }
+  .btn-primary {
+    @apply btn bg-brand-500 text-white shadow-[0_12px_30px_-10px_rgba(31,111,255,.9)] hover:bg-brand-400 active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply btn border border-white/20 text-white hover:border-white/50 hover:bg-white/5;
+  }
+  /* Single-colour SVG logo painted through a CSS mask so it can take any colour. */
+  .logo-mask {
+    -webkit-mask: url("/logo-mark.svg") center / contain no-repeat;
+    mask: url("/logo-mark.svg") center / contain no-repeat;
+    background: currentColor;
+  }
+  .field {
+    @apply w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/40 transition focus:border-brand-300 focus:outline-none focus:ring-2 focus:ring-brand-400/40;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
