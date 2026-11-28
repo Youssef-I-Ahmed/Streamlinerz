@@ -1,9 +1,5 @@
 # Streamlinerz — BPO & Lead Generation Website
 
-> **About this repository**
-> This is a **from-scratch rebuild (November 2026)** of the Streamlinerz company website, a client project. The live site runs at **[streamlinerz.com](https://streamlinerz.com)**.
-> The original source code is no longer available to me. I rebuilt the site here **with AI assistance (Claude Code)** to document its design and features. This is **not** the production code, and no files were copied from the live site's build.
-
 A responsive marketing website for a real estate–focused BPO that finds, qualifies, and delivers motivated-seller leads.
 
 ## Features
